@@ -4,7 +4,7 @@ This repository will serve as the base for designing and sharing materials for t
 
 ## Information:
 
-**When:** 7-8 June; [TBD: 09.00 -- 17.00]  
+**When:** 7-8 June; 09.00 -- 17.00
 **Where:** ARMB.G.17
 
 ## Schedule:
